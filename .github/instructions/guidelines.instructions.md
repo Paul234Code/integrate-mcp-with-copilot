@@ -1,0 +1,1 @@
+applyTo: "**" // This instruction applies to all files in the project, regardless of their extension.
