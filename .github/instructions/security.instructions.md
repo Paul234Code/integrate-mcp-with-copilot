@@ -1,0 +1,2 @@
+applyTo: "**/*.ts, **/*.js" // This instruction applies to all TypeScript and JavaScript files in the project.
+applyTo:"**" // This instruction applies to all files in the project, regardless of their extension.
